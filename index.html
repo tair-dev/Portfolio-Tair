@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tair | Tahir Delgahan - Desarrollo Web y Soluciones Tecnológicas</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">tair.</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#inicio" class="nav__link">Quién Soy</a></li>
+                    <li class="nav__item"><a href="#servicios" class="nav__link">Servicios</a></li>
+                    <li class="nav__item"><a href="#proyectos" class="nav__link">Proyectos</a></li>
+                    <li class="nav__item"><a href="#habilidades" class="nav__link">Habilidades</a></li>
+                    <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
+                </ul>
+            </div>
+
+            <i class="ri-moon-line change-theme" id="theme-button"></i>
+        </nav>
+    </header>
+
+    <main class="main">
+        
+        <section class="hero section" id="inicio">
+            <div class="hero__container container grid">
+                <div class="hero__data">
+                    <span class="hero__greeting">Hola, mi nombre es</span>
+                    <h1 class="hero__name">Tahir Delgahan</h1>
+                    <h2 class="hero__profession">Desarrollador Web & Especialista Tecnológico</h2>
+                    <p class="hero__description">
+                        Lidero <strong>tair</strong>, mi emprendimiento digital donde transformo ideas en soluciones tecnológicas reales. Me especializo en crear sitios web de alto rendimiento, escalables y orientados a resultados, además de ofrecer soporte técnico integral para mantener tu ecosistema tecnológico en perfectas condiciones.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#proyectos" class="button button--ghost">Ver mi trabajo</a>
+                        <a href="https://api.whatsapp.com/message/WK62QM32PJ6AI1?autoload=1&app_absent=0" target="_blank" class="button">Contactar ahora</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="services section" id="servicios">
+            <h2 class="section__title">Lo que puedo hacer por ti</h2>
+            <span class="section__subtitle">Mis Servicios</span>
+
+            <div class="services__container container grid">
+                <article class="services__card">
+                    <i class="ri-code-box-line services__icon"></i>
+                    <h3 class="services__title">Diseño y Desarrollo Web</h3>
+                    <p class="services__description">
+                        Construyo tu presencia digital desde cero con tecnologías modernas. Soluciones adaptables y ultra rápidas.
+                    </p>
+                    <ul class="services__list">
+                        <li><i class="ri-check-line"></i> Landing Pages de alta conversión</li>
+                        <li><i class="ri-check-line"></i> Sitios Web Corporativos</li>
+                        <li><i class="ri-check-line"></i> Tiendas Online (E-commerce)</li>
+                        <li><i class="ri-check-line"></i> Aplicaciones web a medida</li>
+                    </ul>
+                </article>
+
+                <article class="services__card">
+                    <i class="ri-computer-line services__icon"></i>
+                    <h3 class="services__title">Mantenimiento de Computadores</h3>
+                    <p class="services__description">
+                        Como técnico especializado, garantizo que tu hardware y software funcionen con el máximo rendimiento.
+                    </p>
+                    <ul class="services__list">
+                        <li><i class="ri-check-line"></i> Diagnóstico y reparación de equipos</li>
+                        <li><i class="ri-check-line"></i> Optimización de sistema operativo</li>
+                        <li><i class="ri-check-line"></i> Limpieza preventiva y correctiva</li>
+                        <li><i class="ri-check-line"></i> Asesoría en actualización de hardware</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="projects section" id="proyectos">
+            <h2 class="section__title">Proyectos Destacados</h2>
+            <p class="section__description" style="text-align: center; margin-bottom: 2rem;">
+                Tu sitio web es el vendedor que nunca duerme. Aquí tienes una muestra de cómo transformo conceptos complejos en experiencias digitales atractivas, rápidas y rentables. <strong>Descubre mis últimos casos de éxito.</strong>
+            </p>
+
+            <div class="projects__container container grid">
+                <article class="projects__card">
+                    <div class="projects__image-container">
+                        <img src="https://via.placeholder.com/600x400/121212/00E676?text=Proyecto+1" alt="Proyecto de Landing Page" class="projects__img">
+                    </div>
+                    <div class="projects__data">
+                        <h3 class="projects__title">E-commerce de Moda Minimalista</h3>
+                        <p class="projects__description">Tienda online optimizada para dispositivos móviles con pasarela de pagos integrada y carga en menos de 1 segundo.</p>
+                        <a href="URL_DEL_PROYECTO_AQUI" target="_blank" class="button button--small">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <div class="projects__image-container">
+                        <img src="https://via.placeholder.com/600x400/121212/00E676?text=Proyecto+2" alt="Sitio Corporativo" class="projects__img">
+                    </div>
+                    <div class="projects__data">
+                        <h3 class="projects__title">Plataforma Web Corporativa</h3>
+                        <p class="projects__description">Rediseño completo de identidad digital para una agencia local, mejorando su tasa de contacto (leads) en un 40%.</p>
+                        <a href="URL_DEL_PROYECTO_AQUI" target="_blank" class="button button--small">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </article>
+
+                <article class="projects__card">
+                    <div class="projects__image-container">
+                        <img src="https://via.placeholder.com/600x400/121212/00E676?text=Proyecto+3" alt="Desarrollo a Medida" class="projects__img">
+                    </div>
+                    <div class="projects__data">
+                        <h3 class="projects__title">Dashboard de Gestión Interna</h3>
+                        <p class="projects__description">Aplicación web a medida con panel de control estadístico para administración de inventario y clientes.</p>
+                        <a href="URL_DEL_PROYECTO_AQUI" target="_blank" class="button button--small">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="skills section" id="habilidades">
+            <h2 class="section__title">Mi Stack Tecnológico</h2>
+            <span class="section__subtitle">Herramientas que domino</span>
+
+            <div class="skills__container container grid" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem;">
+                <div class="skills__box" style="text-align: center;">
+                    <i class="ri-html5-fill" style="font-size: 3rem; color: var(--first-color);"></i>
+                    <h3 class="skills__name">HTML5</h3>
+                </div>
+                <div class="skills__box" style="text-align: center;">
+                    <i class="ri-css3-fill" style="font-size: 3rem; color: var(--first-color);"></i>
+                    <h3 class="skills__name">CSS3</h3>
+                </div>
+                <div class="skills__box" style="text-align: center;">
+                    <i class="ri-javascript-fill" style="font-size: 3rem; color: var(--first-color);"></i>
+                    <h3 class="skills__name">JavaScript</h3>
+                </div>
+                <div class="skills__box" style="text-align: center;">
+                    <i class="ri-server-fill" style="font-size: 3rem; color: var(--first-color);"></i>
+                    <h3 class="skills__name">PHP</h3>
+                </div>
+                <div class="skills__box" style="text-align: center;">
+                    <i class="ri-wordpress-fill" style="font-size: 3rem; color: var(--first-color);"></i>
+                    <h3 class="skills__name">WordPress</h3>
+                </div>
+                <div class="skills__box" style="text-align: center;">
+                    <i class="ri-line-chart-fill" style="font-size: 3rem; color: var(--first-color);"></i>
+                    <h3 class="skills__name">Marketing Digital</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contacto">
+            <div class="contact__container container grid">
+                <div class="contact__content">
+                    <h2 class="section__title" style="text-align: left;">¿Listo para digitalizar tu negocio?</h2>
+                    <p class="contact__description">
+                        No pierdas más clientes por no tener una presencia online profesional. Escríbeme directamente y hablemos de cómo <strong>tair</strong> puede ayudarte a escalar.
+                    </p>
+                    
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class="ri-mail-send-line contact__icon"></i>
+                            <h3 class="contact__card-title">Email</h3>
+                            <a href="mailto:tu-correo@ejemplo.com" class="contact__card-data">tu-correo@ejemplo.com</a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class="ri-phone-line contact__icon"></i>
+                            <h3 class="contact__card-title">Teléfono</h3>
+                            <span class="contact__card-data">+57 300 000 0000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__social-content">
+                    <h3 class="contact__social-title">Conecta conmigo en redes:</h3>
+                    <div class="contact__social-links">
+                        <a href="https://api.whatsapp.com/message/WK62QM32PJ6AI1?autoload=1&app_absent=0" target="_blank" class="contact__social-link" title="WhatsApp">
+                            <i class="ri-whatsapp-fill"></i> WhatsApp
+                        </a>
+                        <a href="https://linkedin.com/in/tu-perfil" target="_blank" class="contact__social-link" title="LinkedIn">
+                            <i class="ri-linkedin-box-fill"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/tu-usuario" target="_blank" class="contact__social-link" title="GitHub">
+                            <i class="ri-github-fill"></i> GitHub
+                        </a>
+                        <a href="https://instagram.com/tu-perfil" target="_blank" class="contact__social-link" title="Instagram">
+                            <i class="ri-instagram-line"></i> Instagram
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61590858307335" target="_blank" class="contact__social-link" title="Facebook">
+                            <i class="ri-facebook-box-fill"></i> Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container container">
+            <a href="#" class="footer__logo">tair.</a>
+            <p class="footer__copy">&#169; Tahir Delgahan. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://api.whatsapp.com/message/WK62QM32PJ6AI1?autoload=1&app_absent=0" target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
