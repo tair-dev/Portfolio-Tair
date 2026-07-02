@@ -14,7 +14,10 @@
 
     <header class="header" id="header">
         <nav class="nav container">
-            <a href="#" class="nav__logo">tair.</a>
+            <a href="#" class="nav__logo">
+                <img src="media/logo 2 t.png" alt="tair" class="nav__logo-img logo-light">
+                <img src="media/logo 1 t.webp" alt="tair" class="nav__logo-img logo-dark">
+            </a>
 
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
@@ -24,9 +27,19 @@
                     <li class="nav__item"><a href="#habilidades" class="nav__link">Habilidades</a></li>
                     <li class="nav__item"><a href="#contacto" class="nav__link">Contacto</a></li>
                 </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
             </div>
 
-            <i class="ri-moon-line change-theme" id="theme-button"></i>
+            <div class="nav__actions">
+                <i class="ri-moon-line change-theme" id="theme-button"></i>
+                
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -35,15 +48,21 @@
         <section class="hero section" id="inicio">
             <div class="hero__container container grid">
                 <div class="hero__data">
-                    <span class="hero__greeting">Hola, mi nombre es</span>
+                    <span class="hero__greeting">Hola, soy</span>
                     <h1 class="hero__name">Tahir Delgahan</h1>
-                    <h2 class="hero__profession">Desarrollador Web & Especialista Tecnológico</h2>
+                    <h2 class="hero__profession">Desarrollador y diseñador Web </h2>
                     <p class="hero__description">
-                        Lidero <strong>tair</strong>, mi emprendimiento digital donde transformo ideas en soluciones tecnológicas reales. Me especializo en crear sitios web de alto rendimiento, escalables y orientados a resultados, además de ofrecer soporte técnico integral para mantener tu ecosistema tecnológico en perfectas condiciones.
+                        Lidero <strong>tair</strong>, mi emprendimiento digital donde transformo ideas en soluciones tecnológicas reales. Me especializo en crear sitios web de alto rendimiento, escalables y orientados a resultados, además de ofrecer mantenimiento/soporte técnico integral para mantener tu ecosistema tecnológico en perfectas condiciones.
                     </p>
                     <div class="hero__buttons">
                         <a href="#proyectos" class="button button--ghost">Ver mi trabajo</a>
                         <a href="https://api.whatsapp.com/message/WK62QM32PJ6AI1?autoload=1&app_absent=0" target="_blank" class="button">Contactar ahora</a>
+                    </div>
+                </div>
+
+                <div class="hero__img-container">
+                    <div class="hero__img-mask">
+                        <img src="media/perfil_camisaNegra.png" alt="Tahir Delgahan" class="hero__img">
                     </div>
                 </div>
             </div>
@@ -57,9 +76,7 @@
                 <article class="services__card">
                     <i class="ri-code-box-line services__icon"></i>
                     <h3 class="services__title">Diseño y Desarrollo Web</h3>
-                    <p class="services__description">
-                        Construyo tu presencia digital desde cero con tecnologías modernas. Soluciones adaptables y ultra rápidas.
-                    </p>
+                    <p class="services__description">Construyo tu presencia digital desde cero con tecnologías modernas. Soluciones adaptables y ultra rápidas.</p>
                     <ul class="services__list">
                         <li><i class="ri-check-line"></i> Landing Pages de alta conversión</li>
                         <li><i class="ri-check-line"></i> Sitios Web Corporativos</li>
@@ -71,14 +88,23 @@
                 <article class="services__card">
                     <i class="ri-computer-line services__icon"></i>
                     <h3 class="services__title">Mantenimiento de Computadores</h3>
-                    <p class="services__description">
-                        Como técnico especializado, garantizo que tu hardware y software funcionen con el máximo rendimiento.
-                    </p>
+                    <p class="services__description">Como técnico especializado, garantizo que tu hardware y software funcionen con el máximo rendimiento.</p>
                     <ul class="services__list">
                         <li><i class="ri-check-line"></i> Diagnóstico y reparación de equipos</li>
                         <li><i class="ri-check-line"></i> Optimización de sistema operativo</li>
                         <li><i class="ri-check-line"></i> Limpieza preventiva y correctiva</li>
                         <li><i class="ri-check-line"></i> Asesoría en actualización de hardware</li>
+                    </ul>
+                </article>
+
+                <article class="services__card">
+                    <i class="ri-line-chart-line services__icon"></i>
+                    <h3 class="services__title">Marketing Digital</h3>
+                    <p class="services__description">Estrategias integrales para aumentar la visibilidad de tu marca y captar clientes potenciales.</p>
+                    <ul class="services__list">
+                        <li><i class="ri-check-line"></i> Posicionamiento SEO Local y Orgánico</li>
+                        <li><i class="ri-check-line"></i> Campañas de Anuncios Eficientes</li>
+                        <li><i class="ri-check-line"></i> Analítica Web y Embudos de Venta</li>
                     </ul>
                 </article>
             </div>
@@ -93,12 +119,12 @@
             <div class="projects__container container grid">
                 <article class="projects__card">
                     <div class="projects__image-container">
-                        <img src="https://via.placeholder.com/600x400/121212/00E676?text=Proyecto+1" alt="Proyecto de Landing Page" class="projects__img">
+                        <img src="LOGOS/logo 1 t.png" alt="Proyecto de Landing Page" class="projects__img">
                     </div>
                     <div class="projects__data">
                         <h3 class="projects__title">E-commerce de Moda Minimalista</h3>
                         <p class="projects__description">Tienda online optimizada para dispositivos móviles con pasarela de pagos integrada y carga en menos de 1 segundo.</p>
-                        <a href="URL_DEL_PROYECTO_AQUI" target="_blank" class="button button--small">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
+                        <a href="#" target="_blank" class="button button--small button--ghost">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
                     </div>
                 </article>
 
@@ -109,7 +135,7 @@
                     <div class="projects__data">
                         <h3 class="projects__title">Plataforma Web Corporativa</h3>
                         <p class="projects__description">Rediseño completo de identidad digital para una agencia local, mejorando su tasa de contacto (leads) en un 40%.</p>
-                        <a href="URL_DEL_PROYECTO_AQUI" target="_blank" class="button button--small">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
+                        <a href="#" target="_blank" class="button button--small button--ghost">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
                     </div>
                 </article>
 
@@ -120,7 +146,7 @@
                     <div class="projects__data">
                         <h3 class="projects__title">Dashboard de Gestión Interna</h3>
                         <p class="projects__description">Aplicación web a medida con panel de control estadístico para administración de inventario y clientes.</p>
-                        <a href="URL_DEL_PROYECTO_AQUI" target="_blank" class="button button--small">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
+                        <a href="#" target="_blank" class="button button--small button--ghost">Ver Proyecto en Vivo <i class="ri-arrow-right-line"></i></a>
                     </div>
                 </article>
             </div>
@@ -130,31 +156,126 @@
             <h2 class="section__title">Mi Stack Tecnológico</h2>
             <span class="section__subtitle">Herramientas que domino</span>
 
-            <div class="skills__container container grid" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem;">
-                <div class="skills__box" style="text-align: center;">
-                    <i class="ri-html5-fill" style="font-size: 3rem; color: var(--first-color);"></i>
-                    <h3 class="skills__name">HTML5</h3>
+            <div class="skills__slider-wrapper container">
+                
+                <!-- Fila 1: Frontend & Content -->
+                <div class="skills__track row-1">
+                    <!-- Lista Original -->
+                    <div class="skills__list">
+                        <div class="skills__box">
+                            <i class="ri-html5-fill skills__box-icon"></i>
+                            <h3 class="skills__name">HTML5</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-css3-fill skills__box-icon"></i>
+                            <h3 class="skills__name">CSS3</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-javascript-fill skills__box-icon"></i>
+                            <h3 class="skills__name">JavaScript</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-angularjs-fill skills__box-icon"></i>
+                            <h3 class="skills__name">Angular</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-reactjs-fill skills__box-icon"></i>
+                            <h3 class="skills__name">React</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-wordpress-fill skills__box-icon"></i>
+                            <h3 class="skills__name">WordPress</h3>
+                        </div>
+                    </div>
+                    
+                    <!-- Lista Duplicada para el Loop Infinito sin espacios -->
+                    <div class="skills__list" aria-hidden="true">
+                        <div class="skills__box">
+                            <i class="ri-html5-fill skills__box-icon"></i>
+                            <h3 class="skills__name">HTML5</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-css3-fill skills__box-icon"></i>
+                            <h3 class="skills__name">CSS3</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-javascript-fill skills__box-icon"></i>
+                            <h3 class="skills__name">JavaScript</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-angularjs-fill skills__box-icon"></i>
+                            <h3 class="skills__name">Angular</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-reactjs-fill skills__box-icon"></i>
+                            <h3 class="skills__name">React</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-wordpress-fill skills__box-icon"></i>
+                            <h3 class="skills__name">WordPress</h3>
+                        </div>
+                    </div>
                 </div>
-                <div class="skills__box" style="text-align: center;">
-                    <i class="ri-css3-fill" style="font-size: 3rem; color: var(--first-color);"></i>
-                    <h3 class="skills__name">CSS3</h3>
+
+                <!-- Fila 2: Backend, Logic & Marketing -->
+                <div class="skills__track row-2">
+                    <!-- Lista Original -->
+                    <div class="skills__list">
+                        <div class="skills__box">
+                            <i class="ri-server-fill skills__box-icon"></i>
+                            <h3 class="skills__name">PHP</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-code-s-slash-line skills__box-icon"></i>
+                            <h3 class="skills__name">Java</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-leaf-line skills__box-icon"></i>
+                            <h3 class="skills__name">Spring Boot</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-database-2-fill skills__box-icon"></i>
+                            <h3 class="skills__name">SQL</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-braces-line skills__box-icon"></i>
+                            <h3 class="skills__name">TypeScript</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-line-chart-fill skills__box-icon"></i>
+                            <h3 class="skills__name">Marketing</h3>
+                        </div>
+                    </div>
+
+                    <!-- Lista Duplicada para el Loop Infinito sin espacios -->
+                    <div class="skills__list" aria-hidden="true">
+                        <div class="skills__box">
+                            <i class="ri-server-fill skills__box-icon"></i>
+                            <h3 class="skills__name">PHP</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-code-s-slash-line skills__box-icon"></i>
+                            <h3 class="skills__name">Java</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-leaf-line skills__box-icon"></i>
+                            <h3 class="skills__name">Spring Boot</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-database-2-fill skills__box-icon"></i>
+                            <h3 class="skills__name">SQL</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-braces-line skills__box-icon"></i>
+                            <h3 class="skills__name">TypeScript</h3>
+                        </div>
+                        <div class="skills__box">
+                            <i class="ri-line-chart-fill skills__box-icon"></i>
+                            <h3 class="skills__name">Marketing</h3>
+                        </div>
+                    </div>
                 </div>
-                <div class="skills__box" style="text-align: center;">
-                    <i class="ri-javascript-fill" style="font-size: 3rem; color: var(--first-color);"></i>
-                    <h3 class="skills__name">JavaScript</h3>
-                </div>
-                <div class="skills__box" style="text-align: center;">
-                    <i class="ri-server-fill" style="font-size: 3rem; color: var(--first-color);"></i>
-                    <h3 class="skills__name">PHP</h3>
-                </div>
-                <div class="skills__box" style="text-align: center;">
-                    <i class="ri-wordpress-fill" style="font-size: 3rem; color: var(--first-color);"></i>
-                    <h3 class="skills__name">WordPress</h3>
-                </div>
-                <div class="skills__box" style="text-align: center;">
-                    <i class="ri-line-chart-fill" style="font-size: 3rem; color: var(--first-color);"></i>
-                    <h3 class="skills__name">Marketing Digital</h3>
-                </div>
+                
             </div>
         </section>
 
@@ -170,13 +291,12 @@
                         <div class="contact__card">
                             <i class="ri-mail-send-line contact__icon"></i>
                             <h3 class="contact__card-title">Email</h3>
-                            <a href="mailto:tu-correo@ejemplo.com" class="contact__card-data">tu-correo@ejemplo.com</a>
+                            <a href="mailto:tahirdelgahan02@gmail.com" class="contact__card-data">tahirdelgahan02@gmail.com</a>
                         </div>
-
                         <div class="contact__card">
                             <i class="ri-phone-line contact__icon"></i>
                             <h3 class="contact__card-title">Teléfono</h3>
-                            <span class="contact__card-data">+57 300 000 0000</span>
+                            <span class="contact__card-data">+57 315 7337489</span>
                         </div>
                     </div>
                 </div>
@@ -187,13 +307,13 @@
                         <a href="https://api.whatsapp.com/message/WK62QM32PJ6AI1?autoload=1&app_absent=0" target="_blank" class="contact__social-link" title="WhatsApp">
                             <i class="ri-whatsapp-fill"></i> WhatsApp
                         </a>
-                        <a href="https://linkedin.com/in/tu-perfil" target="_blank" class="contact__social-link" title="LinkedIn">
+                        <a href="https://www.linkedin.com/in/tahir-delgahan-aritama-043129375" target="_blank" class="contact__social-link" title="LinkedIn">
                             <i class="ri-linkedin-box-fill"></i> LinkedIn
                         </a>
-                        <a href="https://github.com/tu-usuario" target="_blank" class="contact__social-link" title="GitHub">
+                        <a href="https://github.com/tair-dev" target="_blank" class="contact__social-link" title="GitHub">
                             <i class="ri-github-fill"></i> GitHub
                         </a>
-                        <a href="https://instagram.com/tu-perfil" target="_blank" class="contact__social-link" title="Instagram">
+                        <a href="https://www.instagram.com/tair_devweb" target="_blank" class="contact__social-link" title="Instagram">
                             <i class="ri-instagram-line"></i> Instagram
                         </a>
                         <a href="https://www.facebook.com/profile.php?id=61590858307335" target="_blank" class="contact__social-link" title="Facebook">
@@ -208,7 +328,10 @@
 
     <footer class="footer">
         <div class="footer__container container">
-            <a href="#" class="footer__logo">tair.</a>
+            <a href="#" class="footer__logo">
+                <img src="media/logo 2 t.png" alt="tair" class="footer__logo-img logo-light">
+                <img src="media/logo 1 t.webp" alt="tair" class="footer__logo-img logo-dark">
+            </a>
             <p class="footer__copy">&#169; Tahir Delgahan. Todos los derechos reservados.</p>
         </div>
     </footer>
